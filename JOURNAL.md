@@ -27,8 +27,6 @@ PCB Top;
 PCB Bottom:
 <img width="1800" height="1041" alt="image" src="https://github.com/user-attachments/assets/4119e5b8-5726-4b71-8a48-26e758601211" />
 
-Basic render (Ommitted ESP32, HX711 Module, and Socket Bodies):
-<img width="1768" height="1176" alt="image" src="https://github.com/user-attachments/assets/75709864-dac6-4829-88e8-10c3ae8513a8" />
 
 
 **Total time spent: 3h**
