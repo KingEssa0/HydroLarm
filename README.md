@@ -14,3 +14,12 @@ This was a great project, and I found it really fun. I enjoyed the 3D modelling 
 - [Printable case and cup plate STL files](3D%20Files/)
 
 The Fusion source contains the case, weighing plate, load-cell and fastener references, and the imported PCB assembly with electronic component models. The external setup button is removed. Wire harnesses are not modeled; load-cell and buzzer geometry are nominal references that need checking against the purchased parts.
+
+
+## PCB fabrication files
+
+- [KiCad schematic source](KiCad/HydroLarm.kicad_sch)
+- [KiCad PCB layout source](KiCad/HydroLarm.kicad_pcb)
+- [gerbers.zip — Gerber layers and Excellon drill files](KiCad/gerbers.zip)
+
+The Gerbers are exported from the current button-free, two-layer board. The archive includes front/back copper, solder mask, silkscreen, the board outline, and separate plated/non-plated drill files. KiCad DRC reports zero violations and zero unconnected items.
