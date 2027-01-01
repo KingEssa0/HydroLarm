@@ -21,6 +21,8 @@ The Fusion source contains the case, weighing plate, load-cell and fastener refe
 - [KiCad schematic source](KiCad/HydroLarm.kicad_sch)
 - [KiCad PCB layout source](KiCad/HydroLarm.kicad_pcb)
 - [gerbers.zip — Gerber layers and Excellon drill files](KiCad/gerbers.zip)
+- [Plated-hole drill file (.drl)](KiCad/HydroLarm-PTH.drl)
+- [Non-plated mounting-hole drill file (.drl)](KiCad/HydroLarm-NPTH.drl)
 
 The Gerbers are exported from the current button-free, two-layer board. The archive includes front/back copper, solder mask, silkscreen, the board outline, and separate plated/non-plated drill files. KiCad DRC reports zero violations and zero unconnected items.
 
