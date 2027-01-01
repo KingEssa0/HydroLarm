@@ -59,6 +59,6 @@ The firmware builds successfully and the reminder-flow tests pass. The Bluetooth
 
 ![Current button-free KiCad schematic](images/schematic.png)
 
-### Wiring diagram
+### Wiring diagram (Built with AI)
 
 ![HydroLarm power, load-cell and buzzer wiring](images/wiring-diagram.svg)
