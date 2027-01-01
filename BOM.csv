@@ -1,5 +1,5 @@
 Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
-PCB (5-board batch),PCB,1,2.00,2.00,https://jlcpcb.com/,JLCPCB,Grant,"64x37mm, 2-layer, 1.6mm. Advertised starting price; final fabrication quote may differ."
+PCB (5-board batch),PCB,1,27.00,27.00,https://jlcpcb.com/,JLCPCB,Grant,"64x37mm, 2-layer, 1.6mm. Advertised starting price; final fabrication quote may differ."
 ESP32-C3 SuperMini,Part,1,5.95,5.95,https://protosupplies.com/product/esp32c3-supermini/,ProtoSupplies,Grant,Male headers included.
 SparkFun HX711 SEN-13879,Part,1,4.95,4.95,https://www.sparkfun.com/sparkfun-load-cell-amplifier-hx711.html,SparkFun,Grant,Exact module required for PCB footprint.
 5kg load cell (candidate),Part,1,7.99,7.99,https://www.haljia.com/products/haljia-portable-electronic-weight-sensor-load-cell-weighing-sensor-5kg-hx711-weighing-sensors-ad-module-compatible-with-arduino-raspberry-pi-diy-etc,HALJIA,Grant,"Listed 75x12.7x12.7mm, case designed for 76mm: confirm mounting. Included generic HX711 is spare."
@@ -7,4 +7,4 @@ SparkFun HX711 SEN-13879,Part,1,4.95,4.95,https://www.sparkfun.com/sparkfun-load
 Small electronic parts,Part,1,0.61,0.61,https://www.taydaelectronics.com/0-1uf-50v-multilayer-ceramic-capacitor.html,Tayda,Grant,10x1k and 10x100k resistors $0.30 (minimum packs); 2N3904 $0.02; 1N4148 $0.01; 47uF 25V Panasonic A-4144 $0.16; 2x100nF A-214 $0.12.
 "Headers, sockets and wires",Part,1,2.68,2.68,https://www.taydaelectronics.com/connectors-sockets/40-pin-2-54-mm-single-row-female-pin-header-breakable-7662.html,Tayda,Grant,40-pin female strip $1.59: cut 2x8 and 2x5; verify socket height. Male strip A-197 $0.15; female jumper pack A-6154 $0.94: cut/solder to buzzer and load cell.
 Screws and nuts,Part,1,3.70,3.70,https://boltdepot.com/BrowseList?F_Grade=Class_12.9&F_Length=16mm&ItemsPerPage=10&SortOrder=Catalog,Bolt Depot / RC-N-Go / Newark,Grant,4xM4x16 $0.52; M2x8 4-pack $0.97 at rc-n-go.com; M2 nuts 100-pack $2.21 at newark.com. Need 2 M2 screws and nuts. Confirm variant prices.
-Total,,,,31.25,,,,
+Total,,,,56.25,,,,
