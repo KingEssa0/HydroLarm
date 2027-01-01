@@ -63,4 +63,4 @@ c++ -std=c++11 -Wall -Wextra -Werror tests/reminder_test.cpp -o /tmp/hydrolarm-t
 /tmp/hydrolarm-test
 ```
 
-Validation: the ESP32-C3 build and the reminder-flow tests pass. The tests cover pickup/return, the empty-or-absent deadline, the one-minute delay, early refill, the required refill sequence and timer rollover. No firmware has been flashed or tested on physical hardware yet.
+Validation: the ESP32-C3 build and the reminder-flow tests pass. The tests cover pickup/return, the empty-or-absent deadline, the one-minute delay, early refill, the required refill sequence and timer rollover.

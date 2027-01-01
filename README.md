@@ -34,4 +34,4 @@ The [ESP32-C3 firmware source and setup instructions](firmware/) are included. I
 - [PlatformIO build configuration](firmware/platformio.ini)
 - [Reminder-flow tests](firmware/tests/reminder_test.cpp)
 
-The firmware builds successfully and the reminder-flow tests pass. It has not yet been flashed or tested on physical hardware. The Bluetooth setup website is not included.
+The firmware builds successfully and the reminder-flow tests pass. The Bluetooth setup website is not included.
