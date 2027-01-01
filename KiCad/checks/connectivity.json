@@ -1,0 +1,34 @@
+{
+  "schematic_pcb_agreement": true,
+  "connected_nets": 11,
+  "intentionally_unused_gpio_nets": 10,
+  "matched_component_pads": 47,
+  "board_dimensions_mm": [
+    64,
+    37
+  ],
+  "all_copper_layers_radio_keepout": {
+    "x_mm": [
+      100,
+      124
+    ],
+    "y_mm": [
+      120.5,
+      129.5
+    ]
+  },
+  "module_header_spacing_mm": {
+    "ESP32C3_SuperMini": 15.24,
+    "SparkFun_SEN13879": 27.94
+  },
+  "mounting_hole_centers_mm": [
+    [
+      121.5,
+      133.5
+    ],
+    [
+      161,
+      133.5
+    ]
+  ]
+}

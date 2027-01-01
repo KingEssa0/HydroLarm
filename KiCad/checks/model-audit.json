@@ -1,0 +1,189 @@
+{
+  "footprints": [
+    {
+      "reference": "U2",
+      "models": [
+        {
+          "file": "PinSocket_1x05_P2.54mm_Vertical.step",
+          "sha256": "c65e07a9f21343c3a79efcdc9c439aab14cb7f68bb491c08d95d1fdc007b20e1",
+          "step": true
+        },
+        {
+          "file": "PinSocket_1x05_P2.54mm_Vertical.step",
+          "sha256": "c65e07a9f21343c3a79efcdc9c439aab14cb7f68bb491c08d95d1fdc007b20e1",
+          "step": true
+        },
+        {
+          "file": "SparkFun-HX711-compatible.step",
+          "sha256": "a0b80f0c810d9677db585b1f59d71873223991f71970f0cea69fff3cabae5a29",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "U1",
+      "models": [
+        {
+          "file": "PinSocket_1x08_P2.54mm_Vertical.step",
+          "sha256": "ea08834e672b1f96115f4d51e8db44b9d653dd2798afb956a0277425663d5832",
+          "step": true
+        },
+        {
+          "file": "PinSocket_1x08_P2.54mm_Vertical.step",
+          "sha256": "ea08834e672b1f96115f4d51e8db44b9d653dd2798afb956a0277425663d5832",
+          "step": true
+        },
+        {
+          "file": "ESP32-C3-SuperMini-source.stp",
+          "sha256": "c0207ad602876676036d55835277031cb4ccc961bea802e168f64331f856b361",
+          "step": true
+        },
+        {
+          "file": "PinHeader_1x08_P2.54mm_Vertical.step",
+          "sha256": "081e2b47a2d73a4502efc64d77b9002c9a28047b5776a46043c3d9ca37bac9e1",
+          "step": true
+        },
+        {
+          "file": "PinHeader_1x08_P2.54mm_Vertical.step",
+          "sha256": "081e2b47a2d73a4502efc64d77b9002c9a28047b5776a46043c3d9ca37bac9e1",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "R1",
+      "models": [
+        {
+          "file": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step",
+          "sha256": "46710ac36957e4073ef7e80153823ef7db1ea12932074cb71f43bc4b476a74dc",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "H2",
+      "models": [],
+      "mechanical_hole": true
+    },
+    {
+      "reference": "J2",
+      "models": [
+        {
+          "file": "PinHeader_1x02_P2.54mm_Vertical.step",
+          "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "C2",
+      "models": [
+        {
+          "file": "C_Disc_D5.0mm_W2.5mm_P5.00mm.step",
+          "sha256": "5739d7f7288da1879d2a2e4a8d7f4d1ac5e5ad712d777b40e647ec559cf8ecba",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "D1",
+      "models": [
+        {
+          "file": "D_DO-35_SOD27_P7.62mm_Horizontal.step",
+          "sha256": "9704292191fcb13b3dfc88c1e572df18313ac20023bb230486c878d8dddfdb54",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "Q1",
+      "models": [
+        {
+          "file": "TO-92_Inline_Wide.step",
+          "sha256": "85b7de23bf92112c1cc60ca5fdb644f1a44e150a99f8c6f4f5f29010f50282b9",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "C1",
+      "models": [
+        {
+          "file": "CP_Radial_D5.0mm_P2.00mm.step",
+          "sha256": "96f77599ffdd30a40b9738a02543510138a4977d6427f42fef3fdd584405fc1d",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "R2",
+      "models": [
+        {
+          "file": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step",
+          "sha256": "46710ac36957e4073ef7e80153823ef7db1ea12932074cb71f43bc4b476a74dc",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "C3",
+      "models": [
+        {
+          "file": "C_Disc_D5.0mm_W2.5mm_P5.00mm.step",
+          "sha256": "5739d7f7288da1879d2a2e4a8d7f4d1ac5e5ad712d777b40e647ec559cf8ecba",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "J1",
+      "models": [
+        {
+          "file": "PinHeader_1x04_P2.54mm_Vertical.step",
+          "sha256": "a74079b8d06bda78847623b39ee1855ffd1d9a8c1e896b349e4f1dc2056d44d9",
+          "step": true
+        }
+      ],
+      "mechanical_hole": false
+    },
+    {
+      "reference": "H1",
+      "models": [],
+      "mechanical_hole": true
+    }
+  ],
+  "missing_models": [],
+  "non_step_models": [],
+  "supermini_maximum_pin_center_error_mm": 0,
+  "hx711_model_hole_center_error_mm": 0.01414214,
+  "centered_step_origin_kicad_mm": [
+    132,
+    118.5
+  ],
+  "notes": [
+    "H1 and H2 are bare drilled mounting holes and do not represent installed electronic components.",
+    "HX711 includes its original two male header strips; no duplicate male headers attached."
+  ],
+  "module_board_underside_above_carrier_mm": {
+    "U1": 11,
+    "U2": 11.5
+  },
+  "carrier_dimensions_mm": [
+    64,
+    37,
+    1.6
+  ],
+  "removed_components": [
+    "J3 external tare/setup button connector"
+  ]
+}

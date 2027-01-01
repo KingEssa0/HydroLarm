@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "HydroLarm")(type "KiCad")(uri "${KIPRJMOD}/HydroLarm.kicad_sym")(options "")(descr "HydroLarm self-contained symbols")))

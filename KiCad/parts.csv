@@ -1,0 +1,18 @@
+Reference,Quantity,Value,Footprint,Assembly specification
+U1,1,ESP32-C3 SuperMini,ESP32C3_SuperMini_Socket,"Nologo ESP32-C3 SuperMini; 2 x 8 female sockets, USB at upper board edge"
+U2,1,SparkFun HX711 SEN-13879,SparkFun_HX711_SEN13879_Socket,"SparkFun SEN-13879, 30.48 x 22.86 mm; 2 x 5 female sockets, digital header right"
+J1,1,LOAD CELL,Wire_Header_1x04_P2.54,"Four-wire full-bridge load cell: E+, E-, A-, A+"
+J2,1,5V ACTIVE BUZZER,Wire_Header_1x02_P2.54,"External two-wire 5 V active buzzer, <=20 mA"
+R1,1,1k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"1 kohm, 1/4 W base resistor"
+R2,1,100k,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,"100 kohm, 1/4 W base pulldown"
+Q1,1,2N3904,TO-92_Inline_Wide,"2N3904 in TO-92, pin 1 emitter, 2 base, 3 collector"
+D1,1,1N4148,D_DO-35_SOD27_P7.62mm_Horizontal,"Flyback diode, band/cathode pad 1 to +5V"
+C1,1,47u / 16V,CP_Radial_D5.0mm_P2.00mm,"47 uF, >=16 V, radial, 5 mm diameter, 2 mm pitch"
+C2,1,100n,C_Disc_D5.0mm_W2.5mm_P5.00mm,"100 nF ceramic, >=16 V, 5 mm pitch"
+C3,1,100n,C_Disc_D5.0mm_W2.5mm_P5.00mm,"100 nF ceramic, >=16 V, 5 mm pitch"
+U1 sockets,2,1x08 female 2.54mm,included in U1,Use equal-height sockets; matching male headers on module
+U2 sockets,2,1x05 female 2.54mm,included in U2,Fit both analog and digital sockets; matching male headers on module
+H1 H2,2,M2 screw + insulating standoff,2.2 mm hole,Boss locations require an enclosure update
+LOAD CELL,1,76 x 12.7 x 12.7 mm bar load cell,external,Full four-wire bridge; rating must exceed cup + maximum water weight
+BUZZER,1,"5V active two-wire, <=20mA",external,Connect positive lead J2 pin 1; negative pin 2
+USB supply,1,5V USB-C supply and data cable,U1 USB-C,For USB power and initial programming

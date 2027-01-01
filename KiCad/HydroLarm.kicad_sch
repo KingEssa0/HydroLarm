@@ -1127,7 +1127,7 @@
 				(pin bidirectional line
 					(at 20.32 -17.78 180)
 					(length 5.08)
-					(name "GPIO0_/_TARE"
+					(name "GPIO0"
 						(effects
 							(font
 								(size 1 1)
@@ -1966,17 +1966,7 @@
 		)
 		(uuid "af1530cb-f350-56cf-8d2d-045a861c11c1")
 	)
-	(text "Momentary button"
-		(exclude_from_sim no)
-		(at 209.55 84.455 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "bdeeff72-f2b5-5ebb-8df1-e071f7304e17")
-	)
+	
 	(junction
 		(at 96.52 114.3)
 		(diameter 0)
@@ -2237,26 +2227,8 @@
 		)
 		(uuid "81694fc8-2f7b-5ef1-ab43-e6b3e7ad301e")
 	)
-	(wire
-		(pts
-			(xy 234.95 99.06) (xy 229.87 99.06)
-		)
-		(stroke
-			(width 0.1524)
-			(type default)
-		)
-		(uuid "9998af17-0621-557e-89bc-dd5187571880")
-	)
-	(wire
-		(pts
-			(xy 234.95 101.6) (xy 229.87 101.6)
-		)
-		(stroke
-			(width 0.1524)
-			(type default)
-		)
-		(uuid "9a380e8e-16b2-517a-a7c5-c4a8a18c90a4")
-	)
+	
+	
 	(wire
 		(pts
 			(xy 186.69 149.86) (xy 186.69 154.94)
@@ -2417,16 +2389,7 @@
 		)
 		(uuid "dceb01c5-0af1-5ba4-94ba-05171c53015e")
 	)
-	(wire
-		(pts
-			(xy 82.55 90.17) (xy 87.63 90.17)
-		)
-		(stroke
-			(width 0.1524)
-			(type default)
-		)
-		(uuid "e6bf1480-d324-5ac1-853b-fb93551a06e3")
-	)
+	
 	(wire
 		(pts
 			(xy 96.52 114.3) (xy 109.22 114.3)
@@ -2517,16 +2480,7 @@
 		)
 		(uuid "0b9c2ff2-86a2-56ac-b13f-7d15f0478556")
 	)
-	(label "TARE"
-		(at 229.87 99.06 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "19b4bf11-92c1-56c1-91f5-f32b35cbf6d1")
-	)
+	
 	(label "GND"
 		(at 196.85 73.66 0)
 		(effects
@@ -2607,16 +2561,7 @@
 		)
 		(uuid "3e35f461-7014-5bb1-8104-c5c7d0d5345b")
 	)
-	(label "TARE"
-		(at 87.63 90.17 0)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify left bottom)
-		)
-		(uuid "5feae7ce-191a-5393-b8e1-f9ce97b32470")
-	)
+	
 	(label "+3V3"
 		(at 87.63 64.77 0)
 		(effects
@@ -2777,16 +2722,7 @@
 		)
 		(uuid "cdbf218c-bedc-5868-83bc-65dc8ad1dd6c")
 	)
-	(label "GND"
-		(at 229.87 101.6 180)
-		(effects
-			(font
-				(size 1.016 1.016)
-			)
-			(justify right bottom)
-		)
-		(uuid "d0b0f4db-26bb-522d-8d43-d2dcd77ebc7d")
-	)
+	
 	(label "LC_A_PLUS"
 		(at 229.87 68.58 180)
 		(effects
@@ -3534,85 +3470,7 @@
 			)
 		)
 	)
-	(symbol
-		(lib_id "HydroLarm:Conn_01x02")
-		(at 240.03 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b9ca95c1-958a-57bb-a612-898251826cd6")
-		(property "Reference" "J3"
-			(at 240.03 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "TARE / SETUP BUTTON"
-			(at 240.03 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" "HydroLarm:Wire_Header_1x02_P2.54"
-			(at 240.03 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 240.03 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Description" "External normally-open momentary pushbutton; enable GPIO0 INPUT_PULLUP"
-			(at 240.03 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e8a172aa-b9fb-5a1b-987f-79d07b6b2737")
-		)
-		(pin "2"
-			(uuid "183b0e47-e730-5e3c-b376-e96dd186e683")
-		)
-		(instances
-			(project "HydroLarm"
-				(path "/199f38e6-942f-58b5-94c4-560b460904b7"
-					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
+	
 	(symbol
 		(lib_id "HydroLarm:C")
 		(at 163.83 146.05 0)
@@ -3856,4 +3714,6 @@
 		)
 	)
 	(embedded_fonts no)
+
+(no_connect (at 82.55 90.17) (uuid "a3f2a1e9-f602-463e-9d9a-91706cd8f635"))
 )
