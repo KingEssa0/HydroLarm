@@ -37,3 +37,28 @@ The [ESP32-C3 firmware source and setup instructions](firmware/) are included. I
 - [Reminder-flow tests](firmware/tests/reminder_test.cpp)
 
 The firmware builds successfully and the reminder-flow tests pass. The Bluetooth setup website is not included.
+
+
+## Project pictures
+
+### Full assembly
+
+![Full HydroLarm assembly in Fusion](images/full-assembly.png)
+
+### Inside the case
+
+![HydroLarm interior with PCB and load cell](images/assembly-interior.png)
+
+### PCB
+
+![PCB assembly with electronic component models](images/pcb-3d.png)
+
+![Current button-free PCB layout exported from KiCad](images/pcb-layout.png)
+
+### Schematic
+
+![Current button-free KiCad schematic](images/schematic.png)
+
+### Wiring diagram
+
+![HydroLarm power, load-cell and buzzer wiring](images/wiring-diagram.svg)

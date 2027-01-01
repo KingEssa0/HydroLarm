@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200">
+<rect width="1600" height="1200" fill="#f8fafc"/>
+<style>text{font-family:Arial,sans-serif;fill:#172536;font-size:23px}.title{font-size:38px;font-weight:bold}.heading{font-size:27px;font-weight:bold}.small{font-size:20px}</style>
+<text x="55" y="65" class="title">HydroLarm wiring diagram</text>
+<text x="55" y="105" class="small">Button-free carrier PCB • USB power • four-wire load cell</text>
+<rect x="55" y="155" width="330" height="140" rx="12" fill="white" stroke="#64748b" stroke-width="2"/>
+<text x="75" y="195" class="heading">USB 5 V supply / laptop</text>
+<text x="75" y="235" class="">USB-A to USB-C data cable</text>
+<path d="M385 240 H520" fill="none" stroke="#be123c" stroke-width="4"/>
+<text x="400" y="228" class="small">USB-C</text>
+<rect x="520" y="155" width="380" height="540" rx="12" fill="white" stroke="#64748b" stroke-width="2"/>
+<text x="540" y="195" class="heading">U1  ESP32-C3 SuperMini</text>
+<text x="545" y="290" class="">USB 5 V output → +5 V rail</text>
+<text x="545" y="335" class="">3V3 output → +3.3 V rail</text>
+<text x="545" y="380" class="">GND → common ground</text>
+<text x="545" y="440" class="">GPIO4 ← HX711 DOUT</text>
+<text x="545" y="485" class="">GPIO3 → HX711 PD_SCK</text>
+<text x="545" y="545" class="">GPIO1 → R1 1k → Q1 base</text>
+<text x="545" y="590" class="">R2 100k: base → GND</text>
+<text x="545" y="640" class="">Q1 emitter → GND</text>
+<rect x="1010" y="155" width="535" height="310" rx="12" fill="white" stroke="#64748b" stroke-width="2"/>
+<text x="1030" y="195" class="heading">U2  SparkFun HX711 SEN-13879</text>
+<text x="1035" y="235" class="">VCC (analog) ← +5 V</text>
+<text x="1035" y="280" class="">VDD (logic) ← +3.3 V</text>
+<text x="1035" y="325" class="">GND and shield → common GND</text>
+<text x="1035" y="370" class="">DOUT → GPIO4; PD_SCK ← GPIO3</text>
+<text x="1035" y="415" class="">E+ / E− / A− / A+ → J1</text>
+<path d="M900 300 H1010" fill="none" stroke="#2563eb" stroke-width="4"/>
+<text x="915" y="288" class="small">PCB traces</text>
+<rect x="1010" y="535" width="535" height="240" rx="12" fill="white" stroke="#64748b" stroke-width="2"/>
+<text x="1030" y="575" class="heading">External load cell → J1</text>
+<text x="1035" y="615" class="">Pin 1  E+     excitation positive</text>
+<text x="1035" y="655" class="">Pin 2  E−     excitation negative / GND</text>
+<text x="1035" y="695" class="">Pin 3  A−     signal negative</text>
+<text x="1035" y="735" class="">Pin 4  A+     signal positive</text>
+<path d="M1280 465 V535" stroke="#2563eb" stroke-width="4" fill="none"/>
+<rect x="55" y="775" width="845" height="250" rx="12" fill="white" stroke="#64748b" stroke-width="2"/>
+<text x="75" y="815" class="heading">External 5 V active buzzer → J2</text>
+<text x="80" y="855" class="">Pin 1 (+) → +5 V rail</text>
+<text x="80" y="900" class="">Pin 2 (−) → Q1 collector (switched negative)</text>
+<text x="80" y="945" class="">D1 1N4148: cathode/band → +5 V; anode → collector</text>
+<text x="80" y="990" class="">GPIO1 HIGH switches Q1 on and sounds the buzzer.</text>
+<path d="M710 695 V775" stroke="#be123c" stroke-width="4" fill="none"/>
+<rect x="1010" y="835" width="535" height="190" rx="12" fill="white" stroke="#64748b" stroke-width="2"/>
+<text x="1030" y="875" class="heading">On-board supply capacitors</text>
+<text x="1035" y="910" class="">C1 47 µF and C2 100 nF: +5 V → GND</text>
+<text x="1035" y="960" class="">C3 100 nF: +3.3 V → GND</text>
+<text x="55" y="1095" class="small">Use the load cell datasheet to identify wire functions; wire colors vary.</text>
+<text x="55" y="1140" class="small">Blue link: sensor connections. Red link: power / buzzer. Internal connections are PCB traces.</text>
+</svg>
