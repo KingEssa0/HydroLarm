@@ -23,3 +23,15 @@ The Fusion source contains the case, weighing plate, load-cell and fastener refe
 - [gerbers.zip — Gerber layers and Excellon drill files](KiCad/gerbers.zip)
 
 The Gerbers are exported from the current button-free, two-layer board. The archive includes front/back copper, solder mask, silkscreen, the board outline, and separate plated/non-plated drill files. KiCad DRC reports zero violations and zero unconnected items.
+
+
+## Firmware
+
+The [ESP32-C3 firmware source and setup instructions](firmware/) are included. It reads the HX711 load cell, stores one-time cup calibration and the reminder interval, and controls the buzzer. Setup commands work over USB serial or BLE.
+
+- [Main firmware](firmware/src/main.cpp)
+- [Reminder logic](firmware/include/reminder.h)
+- [PlatformIO build configuration](firmware/platformio.ini)
+- [Reminder-flow tests](firmware/tests/reminder_test.cpp)
+
+The firmware builds successfully and the reminder-flow tests pass. It has not yet been flashed or tested on physical hardware. The Bluetooth setup website is not included.
